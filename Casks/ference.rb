@@ -2,11 +2,11 @@
 # below and the commit it names: edit the template, not this file, which the
 # next render replaces.
 #   template  packaging/homebrew/ference.rb
-#   tag       v0.2.2
-#   commit    c38e4325ff6d59212055a417e76bdad2a0253c89
+#   tag       v0.2.3
+#   commit    a3a7f07b76bb80d61c76621e3e2bb05d393e4cba
 cask "ference" do
-  version "0.2.2"
-  sha256 "b6a5ec35c07c39a14e9ed115e0b8ea00c3d3c68a717f14c5850e5cf03ee0514d"
+  version "0.2.3"
+  sha256 "852a67d1778941dd54a329296aa36a4441f8c139c3e305a3304df7a756cfaf2a"
 
   url "https://github.com/ference-hq/ference/releases/download/v#{version}/Ference.app.zip"
   name "Ference"
