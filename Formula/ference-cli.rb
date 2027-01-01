@@ -2,13 +2,13 @@
 # below and the commit it names: edit the template, not this file, which the
 # next render replaces.
 #   template  packaging/homebrew/ference-cli.rb
-#   tag       v0.2.4
-#   commit    f780c5abb7da41a41c28d08c6f040c9c5d17c690
+#   tag       v0.3.0
+#   commit    f55aaffc2df182fbf5322cdf4fb6731b45c6bcb7
 class FerenceCli < Formula
   desc "Command-line spreadsheet for inference"
   homepage "https://github.com/ference-hq/ference"
-  url "https://github.com/ference-hq/ference/releases/download/v0.2.4/ference-aarch64-apple-darwin.tar.gz"
-  sha256 "994eb4561ebe2d26a378ec2160f98ccce1cf6e81dcd2a09a93307b46bfa3f805"
+  url "https://github.com/ference-hq/ference/releases/download/v0.3.0/ference-aarch64-apple-darwin.tar.gz"
+  sha256 "96504f87d80cbd8bc7c2bbebaadefc19fe1d6cfa96828b6808e8bc4bba6818cd"
 
   depends_on arch: :arm64
   depends_on macos: :golden_gate
@@ -32,10 +32,10 @@ class FerenceCli < Formula
       end
       lines = [
         "# tool: ference-cli",
-        "# version: 0.2.4",
-        "# source_commit: f780c5abb7da41a41c28d08c6f040c9c5d17c690",
+        "# version: 0.3.0",
+        "# source_commit: f55aaffc2df182fbf5322cdf4fb6731b45c6bcb7",
         "# managed_by: brew",
-        "# line: ference-cli 0.2.4 (brew, f780c5abb7da)",
+        "# line: ference-cli 0.3.0 (brew, f55aaffc2df1)",
       ]
       lines += files.sort.map do |f|
         sum = (libexec/f).sha256
